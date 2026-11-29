@@ -1,0 +1,4 @@
+streamlit
+pulp[cbc]==3.3.0
+matplotlib
+numpy
